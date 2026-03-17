@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MovieHub</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+
+<!-- ================= HOME PAGE ================= -->
+<div id="homePage">
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">MovieHub</div>
+    <div class="nav-links">
+        <a href="#">Home</a>
+         <a href="moreinfo.html">About</a>
+        <a href="profile.html">
+    <button>Profile</button>
+</a>
+    </div>
+    
+    
+</nav>
+
+
+<!-- HERO SECTION -->
+<section class="hero">
+
+    <div class="hero-content">
+        <h1>Watch Anywhere.<br>Discover Everything.</h1>
+        <p>Stream trending movies, anime, and shows anytime.</p>
+
+        <input type="text" placeholder="Search movies..." class="search">
+
+        <div class="hero-buttons">
+            <button class="play">▶ Play</button>
+           
+           <button class="info"> More info</button>
+          
+        </div>
+    </div>
+
+</section>
+<section id="work" class="skills">
+
+       <div class="social">
+            
+            <a href="#categories" target="_blank">Categories</a>
+             <a href="#latest" target="_blank">Latest</a>
+            <a href="#topindianmovies" target="_blank">TOP 10</a>
+            <a href="#trending" target="_blank">Trending</a>
+            <a href="#popular" target="_blank">Popular</a>
+            <a href="#oscar" target="_blank">Oscar® nominees and winners</a>
+            <a href="#animes" target="blank">Animes</a>
+            </a>
+        </div>
+       
+</section>
+
+
+<!-- MOVIE PREVIEW -->
+                             <!------------------------ LATEST MOVIES ----------------------->
+<section id="latest" class="preview">
+                        
+<h2>Latest Movies</h2>
+
+<div class="slider-container">
+
+    <button class="slide-btn left" onclick="slideLeft()">❮</button>
+
+    <div class="movie-slider" id="movieSlider">
+    
+
+<!-- Mickey 17 -->
+<div class="movie-card"
+onclick="showInfo(
+'Mickey 17',
+'A disposable employee is sent on dangerous missions on an ice planet where he is repeatedly regenerated after death, leading to unexpected consequences.',
+'2026',
+'English',
+'osYpGSz_0i4'
+)">
+<img src="https://mlpnk72yciwc.i.optimole.com/cqhiHLc.IIZS~2ef73/w:auto/h:auto/q:75/https://bleedingcool.com/wp-content/uploads/2025/01/mickey_oneseven_ver3_xxlg.jpg">
+<h3>Mickey 17</h3>
+</div>
+
+
+<!-- Wolf Man -->
+<div class="movie-card"
+onclick="showInfo(
+'Wolf Man',
+'A man returns to his childhood home and becomes hunted by a mysterious creature during a terrifying full moon night.',
+'2026',
+'English',
+'X3lA3pGJYxk'
+)">
+<img src="https://static1.srcdn.com/wordpress/wp-content/uploads/2023/06/the-wolfman-1941-movie-poster-1.jpeg">
+<h3>Wolf Man</h3>
+</div>
+
+
+<!-- Paddington in Peru -->
+<div class="movie-card"
+onclick="showInfo(
+'Paddington in Peru',
+'Paddington travels to Peru to find his missing aunt and discovers an exciting jungle adventure filled with mystery and humor.',
+'2026',
+'English',
+'1pHDWnXmK7Y'
+)">
+<img src="https://m.media-amazon.com/images/M/MV5BZDAwNzZhZWYtNDljOC00NDgxLTk3OGQtOTE2YTBmYWU5MWUwXkEyXkFqcGc@._V1_.jpg">
+<h3>Paddington in Peru</h3>
+</div>
+
+
+<!-- Snow White -->
+<div class="movie-card"
+onclick="showInfo(
+'Snow White',
+'A live-action retelling of the classic fairy tale where Snow White joins forces with magical allies to reclaim her kingdom.',
+'2026',
+'English',
+'iV46TJKL8cU'
+)">
+<img src="https://sarahgvincentviews.com/wp-content/uploads/2025/03/Snow-White.jpg">
+<h3>Snow White</h3>
+</div>
+
+
+<!-- Elio -->
+<div class="movie-card"
+onclick="showInfo(
+'Elio',
+'A young boy accidentally becomes Earth’s ambassador to an intergalactic organization and must represent humanity.',
+'2026',
+'English',
+'V8E4g0n2YqM'
+)">
+<img src="https://www.gamereactor.eu/media/60/elio_pixarsfirst_4396023b.jpg">
+<h3>Elio</h3>
+</div>
+
+
+<!-- Love Reddy -->
+<div class="movie-card"
+onclick="showInfo(
+'Love Reddy',
+'A heartfelt romantic drama exploring relationships, emotions, and personal transformation.',
+'2026',
+'Telugu',
+'k2lQ8TzY9QY'
+)">
+<img src="https://i.pinimg.com/736x/30/92/0f/30920f37e1bd35b21383127d82a0c1bd.jpg">
+<h3>Love Reddy</h3>
+</div>
+
+
+<!-- Gamblers -->
+<div class="movie-card"
+onclick="showInfo(
+'Gamblers',
+'A gripping crime thriller about high-stakes betting, betrayal, and survival in the underground world.',
+'2026',
+'Telugu',
+'c4pK7J8X9aA'
+)">
+<img src="https://bingeddata.s3.amazonaws.com/uploads/2025/08/gamblers.jpg">
+<h3>Gamblers</h3>
+</div>
+
+
+<!-- Fire -->
+<div class="movie-card"
+onclick="showInfo(
+'Fire',
+'An intense action thriller following a man caught in a dangerous conspiracy filled with revenge and survival.',
+'2026',
+'Tamil',
+'3YkK6n5lZ0Q'
+)">
+<img src="https://bingeddata.s3.amazonaws.com/uploads/2024/12/fire-4.jpg">
+<h3>Fire</h3>
+</div>
+
+
+<!-- Identity -->
+<div class="movie-card"
+onclick="showInfo(
+'Identity',
+'An investigation thriller where a detective uncovers shocking truths while solving a mysterious case.',
+'2026',
+'Malayalam',
+'kX3gP9n7T5U'
+)">
+<img src="https://m.media-amazon.com/images/M/MV5BMTI0MDg1ODkwOF5BMl5BanBnXkFtZTcwMjU3MjAwMQ@@._V1_FMjpg_UX1000_.jpg">
+<h3>Identity</h3>
+</div>
+
+
+<!-- Main Atal Hoon -->
+<div class="movie-card"
+onclick="showInfo(
+'Main Atal Hoon',
+'A biographical drama based on the life and journey of Indian leader Atal Bihari Vajpayee.',
+'2026',
+'Hindi',
+'0rjG8Pp4cJY'
+)">
+<img src="https://assets.gadgets360cdn.com/pricee/assets/product/202301/Main-Atal-Hoon_1673000994.jpg">
+<h3>Main Atal Hoon</h3>
+</div>
+
+ </div>
+
+    <button class="slide-btn right" onclick="slideRight()">❯</button>
+
+</div>
+</section>
+
+                                    <!------------------------ TOP INDIAN MOVIES -------------------------->
+ <section id="topindianmovies" class="preview">
+                         
+<h2>Top 10 Indian Movies</h2>
+<div class="slider-container">
+
+    <button class="slide-btn left" onclick="slideLeft()">❮</button>
+
+    <div class="movie-slider" id="movieSlider">
+
+
+<!-- Pushpa 2: The Rule -->
+<div class="movie-card"
+onclick="showInfo(
+'Pushpa 2: The Rule',
+'Pushpa continues his rise in the red sandalwood smuggling world while facing powerful enemies and intense revenge battles.',
+'2024',
+'Telugu',
+'1kVK0MZlbI4'
+)">
+<img src="https://m.media-amazon.com/images/M/MV5BZjJmMjJmYWMtNTQyYy00NzcxLWE5N2EtMTY5NjRhMGZmYjNlXkEyXkFqcGc@._V1_.jpg">
+<h3>Pushpa 2: The Rule</h3>
+</div>
+
+
+<!-- Devara -->
+<div class="movie-card"
+onclick="showInfo(
+'Devara',
+'A powerful coastal action drama where a fearless man protects his people against dangerous forces and political power struggles.',
+'2024',
+'Telugu',
+'rc61YHl1PFY'
+)">
+<img src="https://www.futuremakernews.co.in/wp-content/uploads/2024/10/Devara-Part-1-4.jpg">
+<h3>Devara</h3>
+</div>
+
+
+<!-- Salaar -->
+<div class="movie-card"
+onclick="showInfo(
+'Salaar',
+'A violent gang leader becomes the most feared man in a dystopian city while protecting his closest friend.',
+'2023',
+'Telugu/Kannada',
+'4GPvYMKtrtI'
+)">
+<img src="https://m.media-amazon.com/images/M/MV5BNTU0ZjYxOWItOWViMC00YWVlLWJlMGUtZjc1YWU0NTlhY2ZhXkEyXkFqcGc@._V1_.jpg">
+<h3>Salaar</h3>
+</div>
+
+
+<!-- Leo -->
+<div class="movie-card"
+onclick="showInfo(
+'Leo',
+'A cafe owner with a hidden violent past gets pulled back into the dangerous world of gangsters.',
+'2023',
+'Tamil',
+'Po3jStA673E'
+)">
+<img src="https://wallpapercave.com/wp/wp14342027.jpg">
+<h3>Leo</h3>
+</div>
+
+
+<!-- Hi Nanna -->
+<div class="movie-card"
+onclick="showInfo(
+'Hi Nanna',
+'An emotional father-daughter story that explores love, sacrifice, and relationships across different phases of life.',
+'2023',
+'Telugu',
+'K3g9xG9l0Kk'
+)">
+<img src="https://images.plex.tv/photo?size=large-480&scale=2&url=https:%2F%2Fmetadata-static.plex.tv%2Fd%2Fgracenote%2Fdb8fa6e943d39e90c4e0ac1dbebe455b.jpg">
+<h3>Hi Nanna</h3>
+</div>
+
+
+<!-- 12th Fail -->
+<div class="movie-card"
+onclick="showInfo(
+'12th Fail',
+'Based on a true story, a young man overcomes poverty and failure to achieve his dream of becoming a civil servant.',
+'2023',
+'Hindi',
+'WeMjo701niU'
+)">
+<img src="https://m.media-amazon.com/images/M/MV5BNTE3OTIxZDYtNjA0NC00N2YxLTg1NGQtOTYxNmZkMDkwOWNjXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg">
+<h3>12th Fail</h3>
+</div>
+
+
+<!-- Laapataa Ladies -->
+<div class="movie-card"
+onclick="showInfo(
+'Laapataa Ladies',
+'A humorous and emotional village story about two brides who get accidentally exchanged during a train journey.',
+'2024',
+'Hindi',
+'5nD2rF8F6uE'
+)">
+<img src="https://i.pinimg.com/736x/ef/36/0e/ef360eaef13b98b5df0334464af117f5.jpg">
+<h3>Laapataa Ladies</h3>
+</div>
+
+
+<!-- Premalu -->
+<div class="movie-card"
+onclick="showInfo(
+'Premalu',
+'A fun romantic comedy about a young man navigating love, friendship, and career struggles in a new city.',
+'2024',
+'Malayalam',
+'7O4Hm070Bc8'
+)">
+<img src="https://m.media-amazon.com/images/M/MV5BN2M1NmNmYmMtMzkzYy00NTc0LTk2ZmEtYzc3NWQ2M2QzYzc1XkEyXkFqcGc@._V1_.jpg">
+<h3>Premalu</h3>
+</div>
+
+
+<!-- Tillu Square -->
+<div class="movie-card"
+onclick="showInfo(
+'Tillu Square',
+'A hilarious sequel following DJ Tillu as he lands in unexpected trouble filled with comedy and romance.',
+'2024',
+'Telugu',
+'kYJY8r9sT8A'
+)">
+<img src="https://img.studioflicks.com/wp-content/uploads/2023/10/30184924/Tillu-Square-Movie-HQ-Poster-4.jpeg">
+<h3>Tillu Square</h3>
+</div>
+
+
+<!-- Manjummel Boys -->
+<div class="movie-card"
+onclick="showInfo(
+'Manjummel Boys',
+'A survival thriller based on a real-life incident where friends attempt a dangerous rescue mission inside a cave.',
+'2024',
+'Malayalam',
+'QwVqz2g7G9A'
+)">
+<img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400/612dec192636849.65def29b93ccd.jpg">
+<h3>Manjummel Boys</h3>
+</div>
+
+ </div>
+
+    <button class="slide-btn right" onclick="slideRight()">❯</button>
+
+</div>
+</section>
+                                <!------------------------ TRENDING MOVIES ----------------------->
+<section id="trending" class="preview">
+<h2>Trending Now</h2>
+<div class="slider-container">
+
+    <button class="slide-btn left" onclick="slideLeft()">❮</button>
+
+    <div class="movie-slider" id="movieSlider">
+
+
+
+  <div class="movie-card"
+onclick="showInfo(
+'Salaar',
+'A violent gang leader becomes the most feared man in a dystopian city.',
+'2023',
+'Telugu',
+'4GPvYMKtrtI'
+)">
+<img src="https://m.media-amazon.com/images/M/MV5BNTU0ZjYxOWItOWViMC00YWVlLWJlMGUtZjc1YWU0NTlhY2ZhXkEyXkFqcGc@._V1_.jpg">
+<h3>Salaar: Part 1 Ceasefire</h3>
+</div>
+
+<div class="movie-card"
+onclick="showInfo(
+'OG (They Call Him OG)',
+'OG follows a feared gangster who returns to Mumbai after disappearing for years. As old enemies rise and power struggles begin again, he seeks revenge while protecting the people loyal to him. The film blends stylish action, intense drama, and a powerful comeback story.',
+'2025',
+'Telugu',
+'FbXOsVByKmk'
+)">
+<img src="https://wallpapercave.com/wp/wp15523803.jpg">
+<h3>OG (They Call Him OG)</h3>
+</div>
+
+
+<div class="movie-card"
+onclick="showInfo(
+'Leo',
+'A cafe owner hides a violent past linked to gangsters.',
+'2023',
+'Tamil',
+'Po3jStA673E'
+)">
+<img src="https://wallpapercave.com/wp/wp14342027.jpg">
+<h3>Leo</h3>
+</div>
+
+<div class="movie-card"
+ onclick="showInfo(
+'Dhurandhar',
+'Dhurandhar is an action drama centered on a fearless and intelligent man who rises against powerful enemies threatening society. Using strategy, courage, and strength, he challenges corruption and injustice while protecting innocent people. The film combines mass action moments with emotional storytelling and heroic elevation.',
+'2024',
+'Telugu',
+'NHk7scrb_9I'
+)">
+<img src="Dhurandhar.jpg">
+<h3>Dhurandhar</h3>
+</div>
+
+<div class="movie-card"
+onclick="showInfo(
+'Animal',
+'A man becomes violent while protecting his family legacy.',
+'2023',
+'Hindi'
+)">
+<img src="https://wallpaperaccess.com/full/12247158.jpg">
+<h3>Animal</h3>
+</div>
+
+ <div class="movie-card"
+ onclick="showInfo(
+'Big Mouth',
+'Big Mouth follows an ordinary lawyer who gets mistakenly identified as a legendary criminal mastermind known as Big Mouse. Trapped inside a dangerous conspiracy involving powerful elites, he must survive prison life and uncover the truth while his wife fights outside to clear his name.',
+'2022',
+'Korean'
+)">
+<img src="https://i.mydramalist.com/Ee5EO_4f.jpg">
+<h3>Big Mouth</h3>
+</div>
+
+<div class="movie-card"
+onclick="showInfo(
+'Saiyaara',
+'Saiyaara is a romantic drama that explores love, emotions, and personal growth as two individuals from different worlds form a deep emotional connection. Their relationship faces challenges from circumstances and past struggles, testing whether love can survive against all odds.',
+'2024',
+'Hindi'
+)">
+<img src="https://m.media-amazon.com/images/M/MV5BNjE1NDkyZmUtMjg3Yi00Njg0LWE5ZTMtNzAxMDg0ZTZiZTA2XkEyXkFqcGc@._V1_.jpg">
+<h3>Saiyaara</h3>
+</div>
+
+<div class="movie-card"
+onclick="showInfo(
+'War',
+'War follows an elite Indian soldier assigned to eliminate his former mentor who has gone rogue. As their high-stakes chase moves across multiple countries, shocking truths emerge about loyalty, betrayal, and hidden missions within the intelligence system.',
+'2019',
+'Hindi'
+)">
+<img src="https://dwnjscqilqpcr.cloudfront.net/assets/uploads/posts_large/2025/5/1747783165_War%202.jpg">
+<h3>War</h3>
+</div>
+
+ <div class="movie-card"
+ onclick="showInfo(
+'Doctor Slump',
+'Doctor Slump tells the story of two former academic rivals who reunite during the lowest phase of their lives. Struggling with career burnout and personal failures, they find comfort, healing, and unexpected romance while helping each other rediscover happiness.',
+'2024',
+'Korean'
+)">
+<img src="https://i.mydramalist.com/d0YzR5_4f.jpg">
+<h3>Doctor Slump</h3>
+</div>
+
+<div class="movie-card"
+onclick="showInfo(
+'Saaho',
+'An undercover officer enters a deadly crime syndicate.',
+'2019',
+'Telugu'
+)">
+<img src="SAAHO.jpg">
+<h3>Saaho</h3>
+</div>
+
+    </div>
+
+    <button class="slide-btn right" onclick="slideRight()">❯</button>
+
+</div>
+</section>
+
+
+                                      <!----------------------- POPULAR MOVIES---------------------->
+<section id="popular" class="preview">
+<h2>Popular Movies</h2>
+<div class="slider-container">
+
+    <button class="slide-btn left" onclick="slideLeft()">❮</button>
+
+    <div class="movie-slider" id="movieSlider">
+
+  <div class="movie-card"
+onclick="showInfo(
+'RRR',
+'Two revolutionaries fight against British rule in an epic action drama.',
+'2022',
+'Telugu'
+)">
+<img src="https://i.etsystatic.com/20387760/r/il/f3a7ff/4445210431/il_fullxfull.4445210431_1rod.jpg">
+<h3>RRR</h3>
+</div>
+
+ <div class="movie-card"
+    onclick="showInfo(
+'Goblin (Guardian: The Lonely and Great God)',
+'Goblin follows an immortal warrior cursed to live forever after being betrayed in his past life. Seeking peace, he searches for the destined bride who can end his immortality. Along the way, he forms deep friendships and experiences love, fate, and emotional healing.',
+'2016',
+'Korean'
+)">
+<img src="https://4.bp.blogspot.com/-3_kNHV5qOJ8/WETAIk5byVI/AAAAAAAAAG8/mG8phiMGMKka1E1ocqTH739Qshh2eBlfwCLcB/s1600/ts8w91byafz9.jpg">
+<h3>Goblin (Guardian: The Lonely and Great God)</h3>
+</div>
+
+<div class="movie-card"
+onclick="showInfo(
+'Jailer',
+'A retired jailer hunts criminals threatening his family.',
+'2023',
+'Tamil'
+)">
+<img src="https://wallpapercave.com/wp/wp13392459.jpg">
+<h3>Jailer</h3>
+</div>
+
+ <div class="movie-card"
+ onclick="showInfo(
+'3 Idiots',
+'3 Idiots tells the story of three engineering students navigating academic pressure and personal dreams in college. Through humor and friendship, they challenge the rigid education system and learn the importance of passion, creativity, and following one’s true interests.',
+'2009',
+'Hindi'
+)">
+<img src="https://m.media-amazon.com/images/M/MV5BNTkyOGVjMGEtNmQzZi00NzFlLTlhOWQtODYyMDc2ZGJmYzFhXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_.jpg">
+<h3>3 Idiots</h3>
+</div>
+
+ <div class="movie-card"
+onclick="showInfo(
+'The Untamed',
+'The Untamed is a fantasy historical drama about two cultivators who uncover a dark conspiracy involving powerful clans and forbidden magic. As they fight evil forces together, their loyalty and friendship grow while they seek justice and restore balance to the world.',
+'2019',
+'Chinese'
+)">
+<img src="https://images.wallpapersden.com/image/download/netflix-the-untamed_bGltbGuUmZqaraWkpJRma2ttrWdobW0.jpg">
+<h3>The Untamed</h3>
+</div>
+
+<div class="movie-card"
+onclick="showInfo(
+'Vikram',
+'A retired agent returns to stop a deadly drug cartel.',
+'2022',
+'Tamil'
+)">
+<img src="https://static1.srcdn.com/wordpress/wp-content/uploads/2024/07/vikram-2022-poster.jpg">
+<h3>Vikram</h3>
+</div>
+ </div>
+
+    <button class="slide-btn right" onclick="slideRight()">❯</button>
+
+</div>
+
+</section>
+
+
+
+
+                             <!------------------------ OSCAR MOVIES ----------------------->
+<section id="latest" class="preview">
+                        
+<h2>Latest Movies</h2>
+
+<div class="slider-container">
+
+    <button class="slide-btn left" onclick="slideLeft()">❮</button>
+
+    <div class="movie-slider" id="movieSlider">
+    
+<!-- Oppenheimer (Winner) -->
+<div class="movie-card"
+onclick="showInfo(
+'Oppenheimer',
+'A biographical drama about J. Robert Oppenheimer and the creation of the atomic bomb during World War II.',
+'2023',
+'English',
+'uYPbbksJxIg'
+)">
+<img src="https://static1.srcdn.com/wordpress/wp-content/uploads/2023/05/oppenheimer-poster.jpg">
+<h3>Oppenheimer </h3>
+</div>
+
+
+<!-- Poor Things (Winner) -->
+<div class="movie-card"
+onclick="showInfo(
+'Poor Things',
+'A woman brought back to life explores the world freely while discovering identity and independence.',
+'2023',
+'English',
+'RlbR5N6veqw'
+)">
+<img src="https://i.pinimg.com/originals/67/42/bf/6742bf1fd81774e6cebd1caf623e8870.jpg">
+<h3>Poor Things </h3>
+</div>
+
+
+<!-- The Holdovers (Winner) -->
+<div class="movie-card"
+onclick="showInfo(
+'The Holdovers',
+'A strict teacher forms an unexpected bond with a troubled student during a lonely winter break.',
+'2023',
+'English',
+'AhKLpJmHhIg'
+)">
+<img src="https://i.pinimg.com/1200x/70/bd/0c/70bd0c19a105106209e78402105bd7af.jpg">
+<h3>The Holdovers </h3>
+</div>
+
+
+<!-- Killers of the Flower Moon (Nominee) -->
+<div class="movie-card"
+onclick="showInfo(
+'Killers of the Flower Moon',
+'A historical crime drama about murders within the Osage Nation after oil wealth discovery.',
+'2023',
+'English',
+'EP34Yoxs3FQ'
+)">
+<img src="https://static1.srcdn.com/wordpress/wp-content/uploads/2023/05/killers-of-the-flower-moon-movie-poster.jpg">
+<h3>Killers of the Flower Moon</h3>
+</div>
+
+
+<!-- Maestro (Nominee) -->
+<div class="movie-card"
+onclick="showInfo(
+'Maestro',
+'A biographical drama about composer Leonard Bernstein and his complex personal life.',
+'2023',
+'English',
+'gJP2QblqLA0'
+)">
+<img src="https://static1.srcdn.com/wordpress/wp-content/uploads/2023/10/maestro-movie-poster.jpg">
+<h3>Maestro </h3>
+</div>
+
+
+<!-- Anatomy of a Fall (Winner) -->
+<div class="movie-card"
+onclick="showInfo(
+'Anatomy of a Fall',
+'A woman becomes the main suspect in her husbands mysterious death during a tense courtroom trial.',
+'2023',
+'French',
+'FUXawkH-ONM'
+)">
+<img src="https://en-images.kinorium.com/movie/1080/8197348.jpg?1686245648">
+<h3>Anatomy of a Fall </h3>
+</div>
+
+
+<!-- Godzilla Minus One (Winner) -->
+<div class="movie-card"
+onclick="showInfo(
+'Godzilla Minus One',
+'Post-war Japan faces destruction when Godzilla emerges, forcing ordinary people into extraordinary heroism.',
+'2023',
+'Japanese',
+'Q3tX1Z5f9bE'
+)">
+<img src="https://wallpapercave.com/wp/wp12691878.jpg">
+<h3>Godzilla Minus One </h3>
+</div>
+
+ </div>
+
+    <button class="slide-btn right" onclick="slideRight()">❯</button>
+
+</div>
+
+</section>
+
+               <!------------CATEGORIES--------------->
+<section id="categories" class="preview"></section>
+
+<h2>CATEGORIES</h2>
+
+<div class="slider-container">
+
+    <button class="slide-btn left" onclick="slideLeft()">❮</button>
+
+    <div class="movie-slider" id="movieSlider">
+
+
+
+
+<a href="action.html" class="category-card">
+<img src="https://i.pinimg.com/1200x/bb/7d/c5/bb7dc5c09494a055073f4d35f44944f3.jpg">
+<h2>Action</h2>
+</a>
+
+<a href="comedy.html" class="category-card">
+<img src="https://i.pinimg.com/1200x/ff/72/58/ff72583ebd785be2a4c60a631c737478.jpg">
+<h2>Comedy</h2>
+</a>
+
+<a href="anime.html" class="category-card">
+<img src="https://i.pinimg.com/736x/80/f4/29/80f4297787ceb89111962a3d51363277.jpg">
+<h2>Anime</h2>
+</a>
+
+<a href="thriller.html" class="category-card">
+<img src="https://i.pinimg.com/736x/ec/e7/7d/ece77d283b543be1824380cacab2ac64.jpg">
+<h2>Thriller</h2>
+</a>
+
+
+
+ </div>
+
+    <button class="slide-btn right" onclick="slideRight()">❯</button>
+
+</div>
+
+</section>
+<!-- ================= MOVIE POPUP ================= -->
+<div id="moviePopup" class="popup">
+
+  <div class="popup-card">
+
+    <!-- CLOSE BUTTON -->
+    <span class="close-btn" onclick="closePopup()">✕</span>
+
+    <!-- MOVIE TITLE -->
+    <div class="popup-header">
+        <h1 id="popupTitle">Movie Title</h1>
+
+        <div class="meta">
+            <span id="popupYear">Year</span>
+            <span id="popupLang">Language</span>
+
+            <!-- PLAY BUTTON -->
+            <button onclick="playVideo()">▶ Play</button>
+        </div>
+    </div>
+
+    <!-- DESCRIPTION -->
+    <p id="popupDesc">
+        Movie description will appear here.
+    </p>
+
+    <!-- YOUTUBE VIDEO WILL LOAD HERE -->
+    <div id="videoContainer"></div>
+
+  </div>
+
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cinematic Movie Profile</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI;
+}
+
+body{
+background:#0b0b0f;
+color:white;
+}
+
+/* Banner */
+
+.banner{
+height:320px;
+background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.9)),
+url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:flex-end;
+padding:40px;
+}
+
+/* Profile header */
+
+.profile-header{
+display:flex;
+align-items:center;
+gap:25px;
+}
+
+.logo{
+width:110px;
+height:110px;
+border-radius:50%;
+background:linear-gradient(45deg,#ff004c,#ff9a00);
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:42px;
+font-weight:bold;
+box-shadow:0 0 25px #ff004c;
+}
+
+.profile-info h1{
+font-size:32px;
+}
+
+.profile-info p{
+opacity:.8;
+margin-top:4px;
+}
+
+.edit-btn{
+margin-top:10px;
+padding:8px 18px;
+border:none;
+border-radius:20px;
+background:linear-gradient(45deg,#ff004c,#ff9a00);
+color:white;
+cursor:pointer;
+}
+
+/* Main layout */
+
+.container{
+padding:40px;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+}
+
+/* Cards */
+
+.card{
+background:#15151d;
+padding:25px;
+border-radius:15px;
+box-shadow:0 0 20px rgba(255,0,90,.3);
+}
+
+/* Genres */
+
+.genre-list span{
+background:#272733;
+padding:8px 15px;
+border-radius:20px;
+margin:5px;
+display:inline-block;
+}
+
+/* Watchlist */
+
+.movies{
+display:flex;
+gap:15px;
+margin-top:15px;
+flex-wrap:wrap;
+}
+
+.movie{
+width:120px;
+height:170px;
+background:#222;
+border-radius:10px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:14px;
+text-align:center;
+padding:10px;
+}
+
+/* Stats */
+
+.stats{
+display:flex;
+gap:30px;
+margin-top:10px;
+}
+
+.stat{
+font-size:20px;
+font-weight:bold;
+}
+
+/* Modal */
+
+.modal{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.8);
+display:none;
+align-items:center;
+justify-content:center;
+}
+
+.modal-box{
+background:#111;
+padding:30px;
+border-radius:15px;
+width:320px;
+}
+
+input,textarea{
+width:100%;
+margin-top:10px;
+padding:8px;
+border-radius:6px;
+border:none;
+}
+
+.save{
+margin-top:15px;
+width:100%;
+padding:10px;
+border:none;
+border-radius:20px;
+background:linear-gradient(45deg,#ff004c,#ff9a00);
+color:white;
+cursor:pointer;
+}
+
+.cinema-list{
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+margin-top:15px;
+}
+
+.cinema{
+background:#1f1f2b;
+padding:15px;
+border-radius:10px;
+width:160px;
+transition:0.3s;
+box-shadow:0 0 10px rgba(255,0,90,.3);
+}
+
+.cinema:hover{
+transform:scale(1.05);
+box-shadow:0 0 20px rgba(255,0,90,.6);
+}
+
+.cinema h3{
+font-size:16px;
+margin-bottom:5px;
+}
+
+.cinema p{
+font-size:12px;
+opacity:0.8;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Banner -->
+
+<div class="banner">
+
+<div class="profile-header">
+
+<div class="logo" id="logo">L</div>
+
+<div class="profile-info">
+<h1 id="name">Lily</h1>
+<p id="email">harshini@email.com</p>
+<button class="edit-btn" onclick="openEdit()">Edit Profile</button>
+</div>
+
+</div>
+
+</div>
+
+<!-- Main Content -->
+
+<div class="container">
+
+<!-- Bio -->
+
+<div class="card">
+<h2>About Me</h2>
+<p id="bio">
+Movie lover 🎬 | I enjoy action, thriller and sci-fi movies.
+Weekend movie marathon fan.
+</p>
+
+<div class="stats">
+<div>
+<div class="stat">120</div>
+Movies Watched
+</div>
+
+<div>
+<div class="stat">340</div>
+Hours Watched
+</div>
+</div>
+
+</div>
+
+<!-- Genres -->
+
+<div class="card">
+<h2>Favorite Genres</h2>
+
+<div class="genre-list">
+<span>Action</span>
+<span>Sci-Fi</span>
+<span>Thriller</span>
+<span>Adventure</span>
+</div>
+
+</div>
+           <!------Language & Regional Cinema--------->
+<div class="card">
+<h2>Language & Regional Cinema</h2>
+
+<div class="cinema-list">
+
+<div class="cinema">
+<h3>Hollywood</h3>
+<p>Action, Sci-Fi and blockbuster movies</p>
+</div>
+
+<div class="cinema">
+<h3>Bollywood</h3>
+<p>Musical, drama and emotional storytelling</p>
+</div>
+
+<div class="cinema">
+<h3>South Indian Cinema</h3>
+<p>Mass action and powerful storytelling</p>
+</div>
+
+<div class="cinema">
+<h3>Korean Cinema</h3>
+<p>Thrillers and unique storytelling style</p>
+</div>
+
+<div class="cinema">
+<h3>Japanese Anime</h3>
+<p>Animated cinematic universes</p>
+</div>
+
+</div>
+
+</div>
+
+<!-- Activity -->
+
+<div class="card">
+<h2>Recent Activity</h2>
+<p>✔ Watched Interstellar</p>
+<p>✔ Added Batman to Watchlist</p>
+<p>✔ Rated Inception ⭐⭐⭐⭐⭐</p>
+</div>
+
+</div>
+
+<!-- Edit Modal -->
+
+<div class="modal" id="modal">
+
+<div class="modal-box">
+
+<h2>Edit Profile</h2>
+
+<input id="editName" placeholder="Name">
+<input id="editEmail" placeholder="Email">
+<textarea id="editBio" placeholder="Bio"></textarea>
+
+<button class="save" onclick="saveProfile()">Save</button>
+
+</div>
+
+</div>
+
+<script>
+
+function openEdit(){
+
+document.getElementById("modal").style.display="flex";
+
+editName.value=name.innerText
+editEmail.value=email.innerText
+editBio.value=bio.innerText
+
+}
+
+function saveProfile(){
+
+name.innerText=editName.value
+email.innerText=editEmail.value
+bio.innerText=editBio.value
+
+logo.innerText=editName.value.charAt(0).toUpperCase()
+
+modal.style.display="none"
+
+}
+
+</script>
+
+</body>
+</html>
